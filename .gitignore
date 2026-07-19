@@ -1,0 +1,33 @@
+# Unreal Engine generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Generated files inside project plugins
+Plugins/**/Binaries/
+Plugins/**/DerivedDataCache/
+Plugins/**/Intermediate/
+Plugins/**/Saved/
+
+# Local developer content
+Content/Developers/
+
+# IDE generated files
+.vs/
+.idea/
+.vscode/
+*.sln
+*.suo
+*.opensdf
+*.opendb
+*.sdf
+*.VC.db
+*.VC.opendb
+*.code-workspace
+UpgradeLog.htm
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
